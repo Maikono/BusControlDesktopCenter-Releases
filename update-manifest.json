@@ -3,9 +3,10 @@
   "downloadUrl": "https://live.verkehr-nrr.de/buscontroldesktopcenter/v0.7.5/BusControlDesktopCenter-0.7.5-setup.exe",
   "headline": "BusControl Nexus v0.7.5 – Fahrtnachweis und Leitstellenberichte",
   "publishedAt": "2026-12-18",
-  "changelog": "Der lokale NEXUS-Stand ergänzt Fahrtnachweise als PDF, direkt anklickbare Fahrtpunkte und den Tagesbericht mit betreibergebundenem Serverabruf. Die bisherigen Routen-Editor-, Ansage-, Dispo+- und Tablet-Verbesserungen bleiben enthalten.",
+  "changelog": "NEXUS 0.7.5 bündelt neue Leitstellenberichte und PDF-Fahrtnachweise, den schnelleren Arbeitsstamm-Abgleich sowie die aktuellen Routen-Editor-, Ansage-, Dispo+-, Konfigurator- und Tablet-Verbesserungen.",
   "changelogItems": [
     "Versionierte OpenStreetMap-Kartenkacheln des Dispatchers werden beim Desktop-Center-Arbeitsstammabgleich aus Upload, Import und Manifest ausgeschlossen; betriebliche Dateien bleiben enthalten.",
+    "Konfigurator-Endstellenhinweise können auf Deutsch, Niederländisch und Englisch bearbeitet und je Fahrzeug gezielt überschrieben werden.",
     "Fahrtnachweise für einzelne Fahrten und Kurse lassen sich als PDF erstellen und vorab ansehen.",
     "Fahrtpunkte öffnen per Links- oder Rechtsklick Zeit, Geschwindigkeit und verfügbare Fahrtdaten.",
     "Der Tagesbericht bietet eine Betriebstagsauswahl und lädt konfigurierte Server-Haltestellenberichte.",
