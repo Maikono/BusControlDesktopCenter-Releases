@@ -1,10 +1,14 @@
 {
-  "version": "0.7.4",
-  "downloadUrl": "https://live.verkehr-nrr.de/buscontroldesktopcenter/v0.7.4/BusControlDesktopCenter-0.7.4-setup.exe",
-  "headline": "BusControl Nexus v0.7.4 – Routen-Editor, Ansagen, Dispo+ und Tablet-Konfiguration",
+  "version": "0.7.5",
+  "downloadUrl": "https://live.verkehr-nrr.de/buscontroldesktopcenter/v0.7.5/BusControlDesktopCenter-0.7.5-setup.exe",
+  "headline": "BusControl Nexus v0.7.5 – Fahrtnachweis und Leitstellenberichte",
   "publishedAt": "2026-12-18",
-  "changelog": "Dieses Update bündelt den vollständigen lokalen NEXUS-Arbeitsbaum: Routen-Editor- und Haltestellenverbesserungen, deutsch/niederländische Haltestellenansagen, weitere Sonderansagen, Dispo+-Vorplanung, Manifest- und Tablet-Konfigurationsverbesserungen sowie den bestehenden Universal-IBIS- und GPX-Stand. Die umfassende GPX/NAV-Pfadüberarbeitung bleibt offen.",
+  "changelog": "Der lokale NEXUS-Stand ergänzt Fahrtnachweise als PDF, direkt anklickbare Fahrtpunkte und den Tagesbericht mit betreibergebundenem Serverabruf. Die bisherigen Routen-Editor-, Ansage-, Dispo+- und Tablet-Verbesserungen bleiben enthalten.",
   "changelogItems": [
+    "Versionierte OpenStreetMap-Kartenkacheln des Dispatchers werden beim Desktop-Center-Arbeitsstammabgleich aus Upload, Import und Manifest ausgeschlossen; betriebliche Dateien bleiben enthalten.",
+    "Fahrtnachweise für einzelne Fahrten und Kurse lassen sich als PDF erstellen und vorab ansehen.",
+    "Fahrtpunkte öffnen per Links- oder Rechtsklick Zeit, Geschwindigkeit und verfügbare Fahrtdaten.",
+    "Der Tagesbericht bietet eine Betriebstagsauswahl und lädt konfigurierte Server-Haltestellenberichte.",
     "Der Routen-Editor verwendet eine responsive Menü- und Kartenansicht; Einträge, Beschreibungen und Dispo+-Auftragskarte passen sich an kompakte Fenster an.",
     "Haltestellen lassen sich mit Einfügemarkierung, automatischem Scrollen und erhaltenem Bearbeitungszustand umsortieren.",
     "Fahrtnummern lassen sich fortlaufend eingeben; Vorlagenzeiten bleiben beim Speichern und erneuten Laden im aktiven Fahrzeitprofil erhalten.",
@@ -15,7 +19,7 @@
     "Verwaltete Geräte-APKs bleiben im bestehenden Manifestformat optional und werden über denselben signierten Veröffentlichungsweg geprüft.",
     "Die Arbeitsstamm-Erkennung und die GPX-Kartenübergänge wurden erweitert; die umfassende GPX/NAV-Pfadüberarbeitung bleibt offen.",
     "Der Routen-Editor unterstützt getrennte deutsche und niederländische Vorspann-/Haltestellenaufnahmen, mehrere Sonderansagen und das Wiederöffnen gespeicherter Zuordnungen.",
-    "Programmversion, Windows-Paket und Kandidatenmanifest verwenden einheitlich 0.7.4; bestehende Betreiber- und Datenquellen-Trennung bleibt erhalten."
+    "Programmversion, Windows-Paket und Kandidatenmanifest verwenden einheitlich 0.7.5; bestehende Betreiber- und Datenquellen-Trennung bleibt erhalten."
   ],
   "required": false
 }
